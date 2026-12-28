@@ -129,5 +129,5 @@ O HTTP Request utiliza a expressão:
 
 ## Arquivos do projeto
 
-- `workflow-telegram-chatbot.json`
+- `workflow-chatbot-telegram.json`
 - `README.md`
