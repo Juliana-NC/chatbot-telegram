@@ -39,6 +39,7 @@ A versão do n8n utilizada é 2.45.7
     - se não houver resultado no estado, envia o erro
 8. O nó HTTP Request consulta a API OpenWeather  
     - procurar a temperatura do local - `GET /data/2.5/weather` por `lat`/`lon` e com
+      - `queue=mensagem formatada`
       - `units=metric`
       - `lang=pt_br` 
       - `appid={{ $env.OPENWEATHER_API_KEY }}` 
